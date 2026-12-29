@@ -35,3 +35,5 @@ npm-debug.log*
 # Системные файлы ОС
 .DS_Store
 Thumbs.db
+
+/.aiforopenide/
